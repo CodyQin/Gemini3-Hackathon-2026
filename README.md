@@ -2,7 +2,7 @@
 
 **Advanced AI Story Analysis Platform powered by Gemini 3.0**
 
-🌐 **Live Demo:** [http://192.9.149.19:3000/](http://192.9.149.19:3000/)
+🌐 **Live Demo:** 
 
 [![Nodal Video Demo](https://img.youtube.com/vi/AZJyQdsa6zc/hqdefault.jpg)](https://www.youtube.com/watch?v=AZJyQdsa6zc "Watch the Demo")
 > 🎥 **Click the image above to watch the full demo**
